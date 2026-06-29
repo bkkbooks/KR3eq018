@@ -1,0 +1,1202 @@
+canonical_identifier: bkk:krp/KR3eq018/v1
+canonical_location: https://kanripo.org/bkk/KR3eq018/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 侶山堂類辯
+  identifiers:
+    krp: KR3eq018
+  tags:
+    kr-categories: KR3eq
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq018.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eq018_000.yaml, hash: 'sha256:bd36cc4ce04a87c8329265e08225644f4aa439246812004d76eb96a296b77678'}
+  - {seq: 1, filename: KR3eq018_001.yaml, hash: 'sha256:1582043e5b9d124d2943261691128d6bb1b7adac8617aa1094eef59fd16f5158'}
+  - {seq: 3, filename: KR3eq018_003.yaml, hash: 'sha256:849f79077fffbdbf738a77469266536b5bf0e0c8abe4fe901fb89e0a9db82c09'}
+  - {seq: 0, filename: KR3eq018_000.yaml, hash: 'sha256:bd36cc4ce04a87c8329265e08225644f4aa439246812004d76eb96a296b77678'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eq018_000.markers.yaml, hash: 'sha256:ef386ba75f6d371ccfb41d2546cf8f9356161f3182e2487f70fdf2c1bb7793a2'}
+  - {seq: 1, role: markers, filename: assets/KR3eq018_001.markers.yaml, hash: 'sha256:2127c8449fd29faaa2b2ccfbf6553429944e73f20922a0da60ef59f686124061'}
+  - {seq: 3, role: markers, filename: assets/KR3eq018_003.markers.yaml, hash: 'sha256:bd643cddd7e1aa6deab3ba411ffdfab6f763d1400b8b653e6b1bb5704a7bd0df'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eq018_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 337
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 26335
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 646
+  label: 辯血
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d3
+    span:
+    - body
+    - 646
+    - 1228
+  label: 辯氣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d4
+    span:
+    - body
+    - 1228
+    - 1839
+  label: 辯兩腎
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d5
+    span:
+    - body
+    - 1839
+    - 2262
+  label: 辯三焦
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d6
+    span:
+    - body
+    - 2262
+    - 2520
+  label: 辯包絡
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d7
+    span:
+    - body
+    - 2520
+    - 3214
+  label: 辯督脈
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d8
+    span:
+    - body
+    - 3214
+    - 3571
+  label: 辯臟腑陰陽
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d9
+    span:
+    - body
+    - 3571
+    - 3855
+  label: 辯九竅
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d10
+    span:
+    - body
+    - 3855
+    - 4071
+  label: 辯七門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d11
+    span:
+    - body
+    - 4071
+    - 4347
+  label: 春傷於風夏生飧泄秋傷於濕冬生咳嗽
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d12
+    span:
+    - body
+    - 4347
+    - 4669
+  label: 冬傷於寒春必病溫夏傷於暑秋必痎瘧
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d13
+    span:
+    - body
+    - 4669
+    - 5265
+  label: 亢則害承乃制制則生化
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d14
+    span:
+    - body
+    - 5265
+    - 5700
+  label: 上部有脈下部無脈其人當吐不吐者死
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d15
+    span:
+    - body
+    - 5700
+    - 6199
+  label: 東方實西方虛瀉南方補北方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d16
+    span:
+    - body
+    - 6199
+    - 6607
+  label: 針經論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d17
+    span:
+    - body
+    - 6607
+    - 6794
+  label: 傷寒書論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d18
+    span:
+    - body
+    - 6794
+    - 6943
+  label: 金匱要略論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d19
+    span:
+    - body
+    - 6943
+    - 7381
+  label: 診法論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d20
+    span:
+    - body
+    - 7381
+    - 7781
+  label: 識脈論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d21
+    span:
+    - body
+    - 7781
+    - 8030
+  label: 音聲言語論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d22
+    span:
+    - body
+    - 8030
+    - 8463
+  label: 望色論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d23
+    span:
+    - body
+    - 8463
+    - 8897
+  label: 問因論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d24
+    span:
+    - body
+    - 8897
+    - 10091
+  label: 傷寒傳經辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d25
+    span:
+    - body
+    - 10091
+    - 10299
+  label: 陽證陰證辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d26
+    span:
+    - body
+    - 10299
+    - 10604
+  label: 陽劇似陰陰劇似陽辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d27
+    span:
+    - body
+    - 10604
+    - 10868
+  label: 陰證本於陽虛辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d28
+    span:
+    - body
+    - 10868
+    - 11384
+  label: 邪正虛實辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d29
+    span:
+    - body
+    - 11384
+    - 11886
+  label: 陽脫陰脫辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d30
+    span:
+    - body
+    - 11886
+    - 12205
+  label: 病有新故辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d31
+    span:
+    - body
+    - 12205
+    - 12414
+  label: 飲酒傷脾辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d32
+    span:
+    - body
+    - 12414
+    - 13076
+  label: 發汗利水辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d33
+    span:
+    - body
+    - 13076
+    - 13501
+  label: 癱勞鼓膈為難治之因辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d34
+    span:
+    - body
+    - 13501
+    - 14010
+  label: 能醫傷寒即能醫痘疹能醫痘疹即能醫癰毒辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d35
+    span:
+    - body
+    - 14010
+    - 14407
+  label: 乳癰鼠瘻辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d36
+    span:
+    - body
+    - 14407
+    - 14769
+  label: 能食而肌肉消瘦辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d37
+    span:
+    - body
+    - 14769
+    - 14855
+  label: 奇恆論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d38
+    span:
+    - body
+    - 14855
+    - 15192
+  label: 利論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d39
+    span:
+    - body
+    - 15192
+    - 15896
+  label: 中風論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d40
+    span:
+    - body
+    - 15896
+    - 16016
+  label: 頭痛論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d41
+    span:
+    - body
+    - 16016
+    - 16196
+  label: 心痛論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d42
+    span:
+    - body
+    - 16196
+    - 16427
+  label: 腹痛論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d43
+    span:
+    - body
+    - 16427
+    - 16568
+  label: 消渴論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d44
+    span:
+    - body
+    - 16568
+    - 16869
+  label: 咳嗽論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d45
+    span:
+    - body
+    - 16869
+    - 17170
+  label: 砂證論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d46
+    span:
+    - body
+    - 17170
+    - 19221
+  label: 痘論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3.d46d4
+    span:
+    - body
+    - 18070
+    - 18510
+  label: 附五類救逆丹
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3.d46d5
+    span:
+    - body
+    - 18510
+    - 18836
+  label: 附百祥丸說
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3.d46d6
+    span:
+    - body
+    - 18836
+    - 19221
+  label: 附玄菟丸
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d47
+    span:
+    - body
+    - 19221
+    - 19817
+  label: 疹論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3.d47d6
+    span:
+    - body
+    - 19530
+    - 19817
+  label: 附治瘄主方
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d48
+    span:
+    - body
+    - 19817
+    - 20392
+  label: 胎前論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d49
+    span:
+    - body
+    - 20392
+    - 20540
+  label: 產後論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d50
+    span:
+    - body
+    - 20540
+    - 20820
+  label: 急下論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d51
+    span:
+    - body
+    - 20820
+    - 20968
+  label: 急溫論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d52
+    span:
+    - body
+    - 20968
+    - 21196
+  label: 汗下論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d53
+    span:
+    - body
+    - 21196
+    - 21811
+  label: 往來寒熱論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d54
+    span:
+    - body
+    - 21811
+    - 21933
+  label: 潮熱論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d55
+    span:
+    - body
+    - 21933
+    - 23795
+  label: 傷寒論編次辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d56
+    span:
+    - body
+    - 23795
+    - 24413
+  label: 風傷衛寒傷榮辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d57
+    span:
+    - body
+    - 24413
+    - 24769
+  label: 醫學入門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d58
+    span:
+    - body
+    - 24769
+    - 25388
+  label: 醫以力學為先
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d59
+    span:
+    - body
+    - 25388
+    - 25582
+  label: 中庸之道
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d60
+    span:
+    - body
+    - 25582
+    - 25736
+  label: 雜證論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq018_jc_001-d3d61
+    span:
+    - body
+    - 25736
+    - 26335
+  label: 十干化五行論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 11694
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 636
+  label: 本草綱領論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d3
+    span:
+    - body
+    - 636
+    - 1251
+  label: 藥性形名論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d4
+    span:
+    - body
+    - 1251
+    - 1514
+  label: 草木不凋論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d5
+    span:
+    - body
+    - 1514
+    - 1647
+  label: 四氣逆從論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d6
+    span:
+    - body
+    - 1647
+    - 1761
+  label: 大棗
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d7
+    span:
+    - body
+    - 1761
+    - 1859
+  label: 梔子
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d8
+    span:
+    - body
+    - 1859
+    - 1945
+  label: 枇杷
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d9
+    span:
+    - body
+    - 1945
+    - 2072
+  label: 款冬花
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d10
+    span:
+    - body
+    - 2072
+    - 2227
+  label: 澤瀉
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d11
+    span:
+    - body
+    - 2227
+    - 2389
+  label: 芍藥
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d12
+    span:
+    - body
+    - 2389
+    - 2498
+  label: 牡丹皮
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d13
+    span:
+    - body
+    - 2498
+    - 2605
+  label: 栝樓
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d14
+    span:
+    - body
+    - 2605
+    - 2723
+  label: 麥芽
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d15
+    span:
+    - body
+    - 2723
+    - 2924
+  label: 薯蕷
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d16
+    span:
+    - body
+    - 2924
+    - 3030
+  label: 枸杞
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d17
+    span:
+    - body
+    - 3030
+    - 3395
+  label: 紅花
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d18
+    span:
+    - body
+    - 3395
+    - 3643
+  label: 石膏
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d19
+    span:
+    - body
+    - 3643
+    - 3815
+  label: 女貞實
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d20
+    span:
+    - body
+    - 3815
+    - 3981
+  label: 蓮實
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d21
+    span:
+    - body
+    - 3981
+    - 4185
+  label: 桑上寄生
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d22
+    span:
+    - body
+    - 4185
+    - 4468
+  label: 紫草茸
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d23
+    span:
+    - body
+    - 4468
+    - 4671
+  label: 枳實
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d24
+    span:
+    - body
+    - 4671
+    - 4890
+  label: 橘皮
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d25
+    span:
+    - body
+    - 4890
+    - 5125
+  label: 麥門冬
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d26
+    span:
+    - body
+    - 5125
+    - 5498
+  label: 防己
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d27
+    span:
+    - body
+    - 5498
+    - 5707
+  label: 附子
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d28
+    span:
+    - body
+    - 5707
+    - 5841
+  label: 丹雄雞
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d29
+    span:
+    - body
+    - 5841
+    - 6000
+  label: 黑豕
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d30
+    span:
+    - body
+    - 6000
+    - 6059
+  label: 鱗類
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d31
+    span:
+    - body
+    - 6059
+    - 6210
+  label: 蚌蛤
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d32
+    span:
+    - body
+    - 6210
+    - 6333
+  label: 血餘
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d33
+    span:
+    - body
+    - 6333
+    - 6573
+  label: 龜板鹿茸
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d34
+    span:
+    - body
+    - 6573
+    - 6796
+  label: 半夏天花粉
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d35
+    span:
+    - body
+    - 6796
+    - 7163
+  label: 百合紫蘇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d36
+    span:
+    - body
+    - 7163
+    - 7336
+  label: 羌活防風
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d37
+    span:
+    - body
+    - 7336
+    - 7598
+  label: 雞子金銀花王不留行
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d38
+    span:
+    - body
+    - 7598
+    - 8146
+  label: 沙參人參黃耆
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d39
+    span:
+    - body
+    - 8146
+    - 8441
+  label: 姜附辯
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d40
+    span:
+    - body
+    - 8441
+    - 8773
+  label: 炮製辯
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d41
+    span:
+    - body
+    - 8773
+    - 8865
+  label: 畏惡反辯
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d42
+    span:
+    - body
+    - 8865
+    - 9263
+  label: 奇偶分兩辯
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d43
+    span:
+    - body
+    - 9263
+    - 9465
+  label: 寒熱補瀉兼用辯
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d44
+    span:
+    - body
+    - 9465
+    - 9659
+  label: 官料藥辯
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d45
+    span:
+    - body
+    - 9659
+    - 10176
+  label: 金匱腎氣丸論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d46
+    span:
+    - body
+    - 10176
+    - 10316
+  label: 枳朮湯論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d47
+    span:
+    - body
+    - 10316
+    - 10468
+  label: 膠艾湯論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d48
+    span:
+    - body
+    - 10468
+    - 11169
+  label: 戊癸合化論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d49
+    span:
+    - body
+    - 11169
+    - 11463
+  label: 太陰陽明論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq018_jc_003-d4d50
+    span:
+    - body
+    - 11463
+    - 11694
+  label: 蛔蟲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq018_jc_000-d5.h1s1
+    span:
+    - body
+    - 0
+    - 712
+  label: 跋
+  type: section
+  level: 1
+hash: sha256:9f1084a5ed265fea81b9edc1cdffe034abd4d821b2fb834cc2b616dad90dcc73
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
